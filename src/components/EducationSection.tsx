@@ -6,7 +6,7 @@ function EducationSection() {
         <h1 className="mb-2 font-semibold">- Formal Education</h1>
         <div className="ms-3">
           <p>SMK Teknik Muhammadiyah Plus Cianjur</p>
-          <p className="my-1 text-sm">Software Engineering</p>
+          <p className="my-1 text-sm">Software and Game Development</p>
           <p className="text-sm">2023 - 2026</p>
         </div>
         <div className="ms-3 mt-3">
