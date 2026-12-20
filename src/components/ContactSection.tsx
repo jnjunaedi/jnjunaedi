@@ -25,6 +25,10 @@ function ContactSection() {
         <a href="https://www.linkedin.com/in/jujun-junaedi-36b3833a2/">
           <img src={linkedin} alt="linkedin" className="w-7" />
         </a>
+        <a href="https://www.facebook.com/profile.php?id=100079710377280">
+          {/* <img src={linkedin} alt="linkedin" className="w-7" /> */}
+          <span>facebook</span>
+        </a>
       </div>
     </section>
   );
