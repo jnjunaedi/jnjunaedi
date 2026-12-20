@@ -4,8 +4,10 @@ function AboutSection() {
       <h1 className="text-xl font-semibold">About me</h1>
       <div className="mt-5">
         <p className="mt-2">
-          As a vocational high school (SMK) graduate with a strong interest in implementing (Clean Architecture) and minimizing dependency on frameworks, I prefer leveraging built-in standard libraries. This approach ensures optimal
-          performance while keeping the codebase clean, readable, and fully under my control. That said, I am also open to using third-party libraries and tools whenever they help streamline the development process.
+          Software and Game Development (PPLG) graduate specializing in backend engineering using native Go and
+          Clean Architecture. Experienced in building scalable microservices architectures, reliable database systems,
+          and responsive full-stack web interfaces. Passionate about writing clean, maintainable, and testable code
+          while minimizing reliance on heavy external frameworks.
         </p>
       </div>
     </section>
