@@ -8,7 +8,7 @@ function HeroSection() {
       <div className="mt-10 px-3">
         <img src={myImage2} alt="my-image" className="w-52" />
         <div className="mt-5">
-          <p className="text-lg">Go Backend Engineer</p>
+          <p className="text-lg">Go Backend Engineer | Full-Stack Developer</p>
           <p className="italic text-sm">"Clean Architecture & Native Go Enthusiast"</p>
         </div>
         <ul className="flex flex-col gap-3 mt-5 ms-5 list-disc">
@@ -16,7 +16,7 @@ function HeroSection() {
           <li>He/him</li>
           <li>jujunjunaedijn@gmail.com</li>
           <li>
-            <a href="https://drive.google.com/file/d/1-ciDxhDyEmDMfcNnDaCnHqJnrQKhLPgP/view?usp=drive_link" className="underline text-blue-800">
+            <a href="https://drive.google.com/file/d/1_3QEfjwlxwm-XKYyi1hLzcAF5jhb1s55/view?usp=drive_link" className="underline text-blue-800">
               Resume
             </a>
           </li>
