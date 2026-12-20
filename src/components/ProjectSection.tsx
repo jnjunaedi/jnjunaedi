@@ -66,8 +66,8 @@ function ProjectSection() {
           <span className="absolute -left-1 top-1">o</span>
           <div className="w-0.5 h-full bg-gray-700 absolute top-10"></div>
           <div className=" ms-5 bg-gray-50 p-2">
-            <h2 className="text-lg">Frontend Dev</h2>
-            <span className="text-sm">December 2024 - Present</span>
+            <h2 className="text-lg">Frontend Projects</h2>
+            <span className="text-sm">December 2024 - December 2026</span>
             <div className="mt-2 ms-3">
               <p>Creating interface layouts (landing pages, multi-page sites) and ensuring visual consistency across specific screen sizes.</p>
               <p className="my-2 font-semibold text-sm">TypeScript - React - TailwindCSS - Bootstrap - HTML/CSS</p>
