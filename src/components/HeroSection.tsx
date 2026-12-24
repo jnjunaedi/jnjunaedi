@@ -16,7 +16,7 @@ function HeroSection() {
           <li>He/him</li>
           <li>jujunjunaedijn@gmail.com</li>
           <li>
-            <a href="https://drive.google.com/file/d/1_3QEfjwlxwm-XKYyi1hLzcAF5jhb1s55/view?usp=drive_link" className="underline text-blue-800">
+            <a href="https://drive.google.com/file/d/12QXhn6aQMVuTDG_D2A02z7_iAkEWkr6Z/view?usp=drive_link" className="underline text-blue-800">
               Resume
             </a>
           </li>
