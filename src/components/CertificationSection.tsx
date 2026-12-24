@@ -12,14 +12,14 @@ function CertificationSection() {
             <div className="relative inline-block overflow-hidden border border-slate-100 cursor-zoom-in">
               <img alt="Vocational competency assessment" className="w-60 h-auto hover:opacity-90 transition-opacity" />
             </div>
-            <p className="text-sm">Achieved a "highly competent" rating for applying clean architecture in an application development task.</p>
+            <p className="text-sm">Memperoleh peringkat "sangat kompeten" karena menerapkan arsitektur bersih dalam tugas pengembangan aplikasi.</p>
             <p className="text-sm">2026</p>
           </div>
           <div className="ms-3 mt-5">
             <div className="relative inline-block overflow-hidden border border-slate-100 cursor-zoom-in">
               <img src={certificate} alt="Industrial visit certificate" className="w-60 h-auto hover:opacity-90 transition-opacity" onClick={() => setIsZoom(true)} />
             </div>
-            <p className="text-sm">Industrial visit</p>
+            <p className="text-sm">Kunjungan industri</p>
             <p className="text-sm">2024</p>
           </div>
         </div>
