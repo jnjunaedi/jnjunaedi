@@ -1,10 +1,10 @@
 > *"Removing the unnecessary for maximum performance, while keeping the code clean and efficient."*
 
-**Backend-focused Software Engineer** with a strong passion for **Fullstack development** and **web design**. I enjoy building reliable systems with **Native Go** on the server side and crafting clean, responsive interfaces on the frontend.
+**Software Engineer yang berfokus pada Backend** dengan minat yang kuat pada **pengembangan Fullstack** dan **desain web**. Saya senang membangun sistem yang andal dengan **Native Go** di sisi server dan merancang antarmuka yang bersih dan responsif di sisi frontend.
 
 ---
 
-#### Featured Frontend Projects
+#### Proyek Frontend Unggulan
 
 <table>
   <tr>
