@@ -4,10 +4,7 @@ function AboutSection() {
       <h1 className="text-xl font-semibold">About me</h1>
       <div className="mt-5">
         <p>
-          Software and Game Development (PPLG) graduate specializing in backend engineering using native Go and
-          Clean Architecture. Experienced in building scalable microservices architectures, reliable database systems,
-          and responsive full-stack web interfaces. Passionate about writing clean, maintainable, and testable code
-          while minimizing reliance on heavy external frameworks.
+          Lulusan Pengembangan Perangkat Lunak dan Game (PPLG) dengan spesialisasi rekayasa backend menggunakan Go native dan Arsitektur Bersih. Berpengalaman dalam membangun arsitektur microservices yang skalabel, sistem basis data yang andal, dan antarmuka web full-stack yang responsif. Bersemangat dalam menulis kode yang bersih, mudah dipelihara, dan mudah diuji sambil meminimalkan ketergantungan pada framework eksternal yang berat.
         </p>
       </div>
     </section>
