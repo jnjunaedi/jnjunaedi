@@ -22,6 +22,7 @@ function SkillSection() {
           <p>Databases & Architecture </p>
           <div className="mt-2 flex flex-wrap gap-2">
             <p className="bg-gray-200 w-fit p-1.5">MySQL</p>
+            <p className="bg-gray-200 w-fit p-1.5">PostgreSQL</p>
             <p className="bg-gray-200 w-fit p-1.5">Clean Architecture</p>
             <p className="bg-gray-200 w-fit p-1.5">Microservices</p>
           </div>
